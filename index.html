@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Portafolio de Dayana Rodríguez: proyectos de Data Analytics, Business Intelligence, SQL, Python y Tableau.">
+  <meta name="description" content="Portafolio de Dayana Rodríguez: proyectos de People Analytics, Data Analytics y Business Intelligence orientados a la toma de decisiones.">
   <meta name="theme-color" content="#102c49">
   <title>Dayana Rodríguez | Data Analytics & Business Intelligence</title>
   <style>
@@ -17,43 +17,65 @@
     .projects{background:var(--pale)}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.project-card{background:var(--white);border:1px solid var(--line);border-left:4px solid #2f719c;border-radius:15px;padding:25px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:13px;min-height:320px;transition:transform .2s,box-shadow .2s}.project-card:hover{transform:translateY(-3px);box-shadow:0 18px 44px rgba(21,52,82,.12)}.project-card.featured{border-left-color:var(--accent);background:linear-gradient(155deg,#fff 70%,#f1fcfa)}.project-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.category{font-size:.72rem;color:#2c6b8b;font-weight:800;letter-spacing:.07em;text-transform:uppercase}.highlight{background:#dff7ee;color:#176b59;padding:3px 9px;border-radius:99px;font-size:.71rem;font-weight:800}.project-card h3{font-size:1.17rem;line-height:1.35;letter-spacing:-.02em;margin:0}.project-card p{font-size:.91rem;color:var(--muted);margin:0}.project-card .insight{border-top:1px solid var(--line);padding-top:12px;color:var(--ink)}.project-card .insight strong{color:#126f80}.card-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:auto;padding-top:8px}.card-actions .btn{padding:9px 13px;font-size:.8rem}.cta{background:#fff;text-align:center}.cta .panel{max-width:800px;margin:auto;background:#f4f9fc}footer{background:#102f4d;color:#d7e7f2;padding:25px 0;font-size:.86rem}footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}footer a{color:#d7e7f2}
     @media(max-width:760px){.nav{align-items:flex-start;flex-direction:column;padding:14px 0;gap:6px}nav{gap:13px}.hero{padding:60px 0}.about-grid,.project-grid{grid-template-columns:1fr}section{padding:48px 0}.project-card{min-height:0}.wrap{padding:0 18px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.project-card{transition:none}}
+
+    .absentismo-card{grid-column:1/-1;min-height:0}
+    .project-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+    .project-metrics>div{border:1px solid var(--line);background:#f5fafd;padding:13px 15px;border-radius:10px}
+    .project-metrics strong{display:block;color:var(--navy);font-size:1.5rem;line-height:1.25;letter-spacing:-.035em}
+    .project-metrics span{display:block;color:var(--muted);font-size:.8rem;margin-top:5px;line-height:1.4}
+    @media(max-width:480px){.project-metrics{grid-template-columns:1fr}.project-top{flex-wrap:wrap}}
   </style>
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header><div class="wrap nav"><a class="brand" href="#inicio">Dayana <span>Rodríguez</span></a><nav aria-label="Navegación principal"><a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav></div></header>
 <main id="contenido">
- <div class="hero" id="inicio"><div class="wrap hero-layout"><div class="hero-copy"><div class="eyebrow">Data Analytics · Business Intelligence</div><h1>De los datos a<br><span>decisiones con impacto.</span></h1><p>Soy Dayana Rodríguez, profesional con más de 4 años de experiencia en remuneraciones y gestión de información. Combino conocimiento del negocio con Python, SQL y herramientas BI para validar datos, automatizar procesos y generar análisis útiles.</p><div class="actions"><a class="btn btn-light" href="#proyectos">Ver proyectos</a><a class="btn btn-outline" href="https://github.com/DayaRodriguezM" target="_blank" rel="noopener noreferrer">Mi GitHub ↗</a></div></div><div class="hero-photo"><img src="Foto_DayanaR.png" alt="Foto de Dayana Rodríguez" loading="eager"></div></div></div>
- <section id="sobre-mi" class="about"><div class="wrap"><div class="section-kicker">Perfil profesional</div><h2 class="section-heading">Análisis, automatización y calidad de datos</h2><div class="about-grid"><article class="panel"><h3>Sobre mí</h3><p>Licenciada en Relaciones Industriales, con experiencia gestionando y validando información de remuneraciones y procesos de alto volumen. He ampliado mi perfil hacia Data Analytics y Business Intelligence mediante proyectos aplicados a operaciones, rentabilidad, clientes y control de calidad.</p><p>Me interesa conectar las necesidades del negocio con soluciones claras, medibles y reproducibles.</p></article><aside class="panel"><h3>Herramientas</h3><div class="skills"><span class="skill">Python</span><span class="skill">pandas</span><span class="skill">SQL Server</span><span class="skill">Power BI</span><span class="skill">DAX</span><span class="skill">Tableau</span><span class="skill">Excel</span><span class="skill">Power Query</span><span class="skill">SAP ERP</span><span class="skill">Data Quality</span></div></aside></div></div></section>
+ <div class="hero" id="inicio"><div class="wrap hero-layout"><div class="hero-copy"><div class="eyebrow">Data Analytics · People Analytics · Business Intelligence</div><h1>De los datos a<br><span>decisiones con impacto.</span></h1><p>Soy Dayana Rodríguez, profesional con más de 4 años de experiencia en remuneraciones y gestión de información. Combino conocimiento del negocio con Python, SQL y herramientas BI para validar datos, automatizar procesos y generar análisis útiles.</p><div class="actions"><a class="btn btn-light" href="#proyectos">Ver proyectos</a><a class="btn btn-outline" href="https://github.com/DayaRodriguezM" target="_blank" rel="noopener noreferrer">Mi GitHub ↗</a></div></div><div class="hero-photo"><img src="Foto_DayanaR.png" alt="Foto de Dayana Rodríguez" loading="eager"></div></div></div>
+ <section id="sobre-mi" class="about"><div class="wrap"><div class="section-kicker">Perfil profesional</div><h2 class="section-heading">Análisis, automatización y calidad de datos</h2><div class="about-grid"><article class="panel"><h3>Sobre mí</h3><p>Licenciada en Relaciones Industriales, con más de cuatro años de experiencia en remuneraciones, gestión de procesos y validación de información de alto volumen. He ampliado mi perfil hacia Data Analytics, Business Intelligence y People Analytics, desarrollando soluciones orientadas a la gestión de personas, automatización y calidad de datos.</p><p>Mi enfoque es conectar las necesidades del negocio con información confiable e insights accionables para apoyar la toma de decisiones.</p></article><aside class="panel"><h3>Herramientas</h3><div class="skills"><span class="skill">Python</span><span class="skill">pandas</span><span class="skill">SQL Server</span><span class="skill">Power BI</span><span class="skill">DAX</span><span class="skill">Tableau</span><span class="skill">Excel</span><span class="skill">Power Query</span><span class="skill">SAP ERP</span><span class="skill">Data Quality</span></div></aside></div></div></section>
  
 <section id="proyectos" class="projects">
   <div class="wrap">
-
     <div class="section-kicker">Portafolio</div>
-
     <h2 class="section-heading">Proyectos seleccionados</h2>
-
-    <p class="section-intro">
-      Proyectos aplicados a People Analytics, automatización,
-      calidad de datos y Business Intelligence, orientados a
-      transformar información en soluciones de negocio.
-    </p>
-
+    <p class="section-intro">Proyectos aplicados a People Analytics, automatización y Business Intelligence, orientados a transformar datos en información confiable, identificar oportunidades de mejora y apoyar decisiones de negocio.</p>
     <div class="project-grid">
+      <article class="project-card featured absentismo-card">
+        <div class="project-top">
+          <span class="category">People Analytics · Business Intelligence</span>
+          <span class="highlight">Proyecto reciente</span>
+        </div>
+        <h3>People Analytics | Análisis de absentismo laboral</h3>
+        <p>Análisis del absentismo laboral de una empresa ficticia durante 2024–2026 para identificar patrones temporales, diferencias organizacionales y oportunidades de mejora en la planificación de ausencias.</p>
+        <div class="skills">
+          <span class="skill">SQL Server</span>
+          <span class="skill">Power BI</span>
+          <span class="skill">DAX</span>
+          <span class="skill">Data Quality</span>
+          <span class="skill">People Analytics</span>
+        </div>
+        <div class="project-metrics">
+          <div><strong>3.210</strong><span>Eventos analizados</span></div>
+          <div><strong>2,17 M</strong><span>Horas programadas</span></div>
+          <div><strong>48,00 %</strong><span>Horas de absentismo no planificado (% del total)</span></div>
+        </div>
+        <p class="insight"><strong>Hallazgo clave:</strong> las vacaciones representan el 52,71 % de las horas de ausencia, lo que refuerza la importancia de diferenciar los indicadores para apoyar decisiones de RRHH y Operaciones.</p>
+        <div class="card-actions">
+          <a class="btn btn-primary"
+             href="https://github.com/DayaRodriguezM/People-Analytics-02-Absentismo-Laboral"
+             target="_blank" rel="noopener noreferrer">Repositorio ↗</a>
+        </div>
+      </article>
 
-      <!-- WORKFORCE ANALYTICS - PROYECTO DESTACADO -->
-
-      <article class="project-card featured"
-               style="grid-column:1 / -1; min-height:0;">
+      <article class="project-card">
 
         <div class="project-top">
           <span class="category">
             People Analytics · Business Intelligence
           </span>
-          <span class="highlight">Proyecto reciente</span>
+          
         </div>
 
-        <h3>Workforce Analytics | Dotación, rotación y gestión del talento</h3>
+        <h3>Workforce Analytics | Dotación, rotación y antigüedad</h3>
 
         <p>
           Desarrollo integral de una solución de People Analytics
@@ -73,8 +95,8 @@
         <p class="insight">
           <strong>Alcance:</strong> 713.878 registros sintéticos
           en 18 tablas relacionales y un dashboard de tres páginas
-          para identificar tendencias de dotación, rotación
-          y composición laboral.
+          para apoyar el seguimiento de dotación, rotación
+          y antigüedad.
         </p>
 
         <div class="card-actions">
@@ -90,8 +112,6 @@
         </div>
 
       </article>
-
-      <!-- PAYROLL ANALYTICS -->
 
       <article class="project-card">
         <div class="project-top">
@@ -133,8 +153,6 @@
         </div>
       </article>
 
-      <!-- ANTICIPOS -->
-
       <article class="project-card">
         <div class="project-top">
           <span class="category">Conciliación · Procesos</span>
@@ -169,43 +187,6 @@
         </div>
       </article>
 
-      <!-- UBER -->
-
-      <article class="project-card">
-        <div class="project-top">
-          <span class="category">SQL · Calidad de datos</span>
-        </div>
-
-        <h3>Uber 2024 | Data Quality &amp; Profitability</h3>
-
-        <p>
-          Auditoría y preparación de datos transaccionales
-          para analizar rentabilidad y desempeño de campañas
-          sobre información consistente.
-        </p>
-
-        <div class="skills">
-          <span class="skill">SQL Server</span>
-          <span class="skill">CTEs</span>
-          <span class="skill">Data Quality</span>
-        </div>
-
-        <p class="insight">
-          <strong>Hallazgo:</strong> 1.224 registros duplicados
-          detectados; el tratamiento de inconsistencias evitó
-          distorsiones en los indicadores de rentabilidad.
-        </p>
-
-        <div class="card-actions">
-          <a class="btn btn-primary"
-             href="https://github.com/DayaRodriguezM/uber-2024-sql-data-quality-profitability"
-             target="_blank"
-             rel="noopener noreferrer">Repositorio ↗</a>
-        </div>
-      </article>
-
-      <!-- RAPPIPLUS -->
-
       <article class="project-card">
         <div class="project-top">
           <span class="category">Analítica comercial</span>
@@ -239,81 +220,13 @@
              rel="noopener noreferrer">Repositorio ↗</a>
         </div>
       </article>
-
-      <!-- DESEMPEÑO COMERCIAL -->
-
-      <article class="project-card">
-        <div class="project-top">
-          <span class="category">Business Intelligence</span>
-        </div>
-
-        <h3>Dashboard Comercial Regional 2024–2025</h3>
-
-        <p>
-          Tablero de análisis comercial con indicadores
-          de ingresos, márgenes y desempeño por país,
-          categoría y producto.
-        </p>
-
-        <div class="skills">
-          <span class="skill">Power BI</span>
-          <span class="skill">DAX</span>
-          <span class="skill">Tableau</span>
-        </div>
-
-        <p class="insight">
-          <strong>Alcance:</strong> más de 58.000 transacciones
-          analizadas para detectar patrones y oportunidades
-          de mejora.
-        </p>
-
-        <div class="card-actions">
-          <a class="btn btn-primary"
-             href="https://github.com/DayaRodriguezM/dashboard-desempeno-comercial-tableau"
-             target="_blank"
-             rel="noopener noreferrer">Repositorio ↗</a>
-        </div>
-      </article>
-
-      <!-- REAL ESTATE -->
-
-      <article class="project-card">
-        <div class="project-top">
-          <span class="category">BI · Real Estate</span>
-        </div>
-
-        <h3>Andes Capital Real Estate | Análisis comercial inmobiliario</h3>
-
-        <p>
-          Evaluación de ventas, comportamiento de clientes,
-          estacionalidad y desempeño por ubicación y
-          tipo de propiedad.
-        </p>
-
-        <div class="skills">
-          <span class="skill">Power BI</span>
-          <span class="skill">Tableau</span>
-          <span class="skill">Power Query</span>
-        </div>
-
-        <p class="insight">
-          <strong>Enfoque:</strong> identificar segmentos
-          y zonas relevantes para apoyar decisiones
-          comerciales.
-        </p>
-
-        <div class="card-actions">
-          <a class="btn btn-primary"
-             href="https://github.com/DayaRodriguezM/dashboard-desempeno-inmobiliario-tableau"
-             target="_blank"
-             rel="noopener noreferrer">Repositorio ↗</a>
-        </div>
-      </article>
-
+    </div>
+    <div class="actions" style="justify-content:center">
+      <a class="btn btn-secondary" href="https://github.com/DayaRodriguezM" target="_blank" rel="noopener noreferrer">Ver todos mis proyectos en GitHub ↗</a>
     </div>
   </div>
 </section>
- <section id="contacto" class="cta"><div class="wrap"><div class="panel"><div class="section-kicker">Conectemos</div><h2 class="section-heading">Datos que se convierten en soluciones.</h2><p>¿Quieres conocer más sobre mis proyectos o conversar sobre oportunidades de Data Analytics y Business Intelligence?</p><div class="actions" style="justify-content:center"><a class="btn btn-primary" href="https://github.com/DayaRodriguezM" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="btn btn-secondary" href="https://www.linkedin.com/in/dayanarodriguezmendez/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div></div></section>
+ <section id="contacto" class="cta"><div class="wrap"><div class="panel"><div class="section-kicker">Conectemos</div><h2 class="section-heading">Datos que se convierten en soluciones.</h2><p>¿Quieres conocer más sobre mis proyectos o conversar sobre oportunidades de Data Analytics y Business Intelligence?</p><div class="actions" style="justify-content:center"><a class="btn btn-primary" href="https://github.com/DayaRodriguezM" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="btn btn-secondary" href="https://www.linkedin.com/in/dayanarodriguezdatapeopleanalyst/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div></div></section>
 </main>
 <footer><div class="wrap"><span>© 2026 Dayana Rodríguez · Portafolio de Data Analytics</span><span>Construido con HTML y CSS · Publicado en GitHub Pages</span></div></footer>
 </body>
